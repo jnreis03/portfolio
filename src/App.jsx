@@ -136,7 +136,7 @@ export default function App() {
       ...t.links.vidapet,
     },
     { id: 'livre', url: 'https://livre.digital', icon: livreIcon, ...t.links.livre },
-    { id: 'carboncalc', url: 'https://carboncalc-db4e.onrender.com', icon: carboncalcIcon, ...t.links.carboncalc },
+    { id: 'carboncalc', url: 'https://carboncalc-backend-production-8d1a4609.up.railway.app', icon: carboncalcIcon, ...t.links.carboncalc },
     { id: 'github', url: 'https://github.com/jnreis03', icon: githubIcon, ...t.links.github },
     { id: 'linkedin', url: 'https://www.linkedin.com/in/jreis03/', icon: linkedinIcon, ...t.links.linkedin },
     { id: 'instagram', url: 'https://www.instagram.com/reisnetooo', icon: instagramIcon, ...t.links.instagram },
